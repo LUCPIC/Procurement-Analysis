@@ -1,0 +1,8 @@
+{
+  "name": "PROCAN Procurement Analysis",
+  "description": "A comprehensive construction management platform integrating procurement, risk, contracts (FIDIC/RICS), and BIM data with AI-driven insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
